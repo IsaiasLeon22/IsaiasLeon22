@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hola, soy Isaías León 👋
 
-<!--
-**IsaiasLeon22/IsaiasLeon22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **4.º año de Ingeniería en Informática** (Duoc UC — Santiago, Chile) con enfoque en **Ciberseguridad, Desarrollo de Software e Inteligencia Artificial aplicada**.
 
-Here are some ideas to get you started:
+Me especializo en construir agentes de IA con trazabilidad, automatizar análisis de seguridad y desarrollar soluciones backend limpias y escalables.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Stack Técnico
+- **Lenguajes:** Python, JavaScript, SQL, PHP
+- **IA & Datos:** Agentes autónomos (LLMs), Streamlit, Pandas, TensorFlow/Keras, Power BI
+- **Ciberseguridad & Sistemas:** Kali Linux, Nmap, Whois, Arping, análisis de vulnerabilidades y mitigación
+- **Herramientas:** Git, GitHub, Godot 4, entornos virtuales y gestión segura de credenciales
+
+---
+
+### Proyectos Destacados
+- **[Agente de Riesgo Financiero](https://github.com/IsaiasLeon22/agente-riesgo-financiero):** Agente autónomo en Python para evaluación de escenarios financieros con trazabilidad y logs estructurados.
+- **Dashboard de Observabilidad IA:** Panel interactivo en Streamlit y Pandas para monitoreo en tiempo real, métricas de latencia/consistencia y filtros de seguridad contra inyección de prompts.
+- **Agente de IA para RR.HH.:** Asistente automatizado basado en modelos de lenguaje para gestión y soporte de procesos de Recursos Humanos.
+- **SecuriPyME & Scripts de Reconocimiento:** Arquitectura de monitoreo preventivo y scripts de automatización en Python/Bash para auditoría de red.
+
+---
+
+### Contacto
+- **Correo:** isaiasleon221@gmail.com
+- **Ubicación:** Santiago, Chile
